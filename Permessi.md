@@ -11,3 +11,4 @@
 * _**update account**_
 * _**delete account**_
 * _**show actions of all users**_: permette di poter visualizzare le azioni degli altri utenti
+* _**change the action account**_: permettere di modificare il nominativo dell'azione
